@@ -1,0 +1,64 @@
+2026-05-28 18:13:45,585 - db_helper - DEBUG - This is a debug message from db_helper
+2026-05-28 18:13:45,585 - db_helper - INFO - This is an info message from db_helper
+2026-05-28 18:13:45,586 - db_helper - WARNING - This is a warning message from db_helper
+2026-05-28 18:13:45,586 - db_helper - ERROR - This is an error message from db_helper
+2026-05-28 18:13:45,586 - db_helper - CRITICAL - This is a critical message from db_helper
+2026-05-28 18:13:45,586 - db_helper - INFO - Inserting data for date: 2024-08-12
+2026-05-28 18:13:46,565 - db_helper - INFO - Fetching expenses for date: 2024-08-12
+2026-05-28 18:13:46,682 - db_helper - INFO - Deleting data for date: 2024-08-04
+2026-05-28 18:13:46,750 - db_helper - INFO - Fetching expenses summary for date range: 2024-08-01 to 2024-08-31
+2026-05-28 18:23:41,518 - db_helper - INFO - Inserting data for date: 2024-08-12
+2026-05-28 18:23:42,052 - db_helper - INFO - Fetching expenses for date: 2024-08-12
+2026-05-28 18:23:42,100 - db_helper - INFO - Deleting data for date: 2024-08-04
+2026-05-28 18:23:42,144 - db_helper - INFO - Fetching expenses summary for date range: 2024-08-01 to 2024-08-31
+2026-05-29 11:44:02,694 - db_helper - INFO - Fetching expenses for date: 2024-08-01
+2026-05-29 12:01:39,774 - db_helper - INFO - Fetching expenses for date: 2024-08-01
+2026-05-29 12:02:14,419 - db_helper - INFO - Fetching expenses for date: 2024-08-05
+2026-05-29 12:40:53,169 - db_helper - INFO - Fetching expenses for date: 2024-08-01
+2026-05-29 12:41:30,134 - db_helper - INFO - Fetching expenses for date: 2024-08-01
+2026-05-29 12:45:49,800 - db_helper - INFO - Fetching expenses for date: 2024-08-01
+2026-05-29 12:45:57,931 - db_helper - INFO - Deleting data for date: 2024-08-01
+2026-05-29 12:57:44,336 - db_helper - INFO - Fetching expenses for date: 2024-08-01
+2026-05-31 11:03:37,114 - db_helper - INFO - Fetching expenses for date: 2024-08-05
+2026-05-31 11:03:42,689 - db_helper - INFO - Fetching expenses for date: 2024-08-15
+2026-05-31 11:04:08,928 - db_helper - INFO - Fetching expenses for date: 2025-08-15
+2026-05-31 11:04:45,612 - db_helper - INFO - Deleting data for date: 2025-08-15
+2026-05-31 11:04:45,640 - db_helper - INFO - Inserting data for date: 2025-08-15
+2026-05-31 11:04:48,170 - db_helper - INFO - Deleting data for date: 2025-08-15
+2026-05-31 11:04:48,202 - db_helper - INFO - Inserting data for date: 2025-08-15
+2026-05-31 11:04:50,958 - db_helper - INFO - Deleting data for date: 2025-08-15
+2026-05-31 11:04:51,224 - db_helper - INFO - Inserting data for date: 2025-08-15
+2026-05-31 11:04:51,697 - db_helper - INFO - Deleting data for date: 2025-08-15
+2026-05-31 11:04:51,798 - db_helper - INFO - Inserting data for date: 2025-08-15
+2026-05-31 11:06:04,360 - db_helper - INFO - Fetching expenses for date: 2024-08-01
+2026-05-31 11:06:12,191 - db_helper - INFO - Fetching expenses for date: 2026-08-26
+2026-05-31 11:06:37,534 - db_helper - INFO - Deleting data for date: 2026-08-26
+2026-05-31 11:06:37,566 - db_helper - INFO - Inserting data for date: 2026-08-26
+2026-05-31 11:06:39,590 - db_helper - INFO - Deleting data for date: 2026-08-26
+2026-05-31 11:06:39,642 - db_helper - INFO - Inserting data for date: 2026-08-26
+2026-05-31 11:06:40,242 - db_helper - INFO - Deleting data for date: 2026-08-26
+2026-05-31 11:06:40,344 - db_helper - INFO - Inserting data for date: 2026-08-26
+2026-05-31 11:06:40,664 - db_helper - INFO - Deleting data for date: 2026-08-26
+2026-05-31 11:06:40,683 - db_helper - INFO - Inserting data for date: 2026-08-26
+2026-05-31 11:13:44,430 - db_helper - INFO - Fetching expenses for date: 2025-08-26
+2026-05-31 11:14:41,052 - db_helper - INFO - Fetching expenses for date: 2026-08-26
+2026-05-31 11:42:53,798 - db_helper - INFO - Fetching expenses for date: 2024-08-01
+2026-05-31 11:48:07,019 - db_helper - INFO - Fetching expenses summary for date range: 2024-08-02 to 2024-08-03
+2026-05-31 11:48:09,457 - db_helper - INFO - Fetching expenses summary for date range: 2024-08-02 to 2024-08-03
+2026-05-31 11:48:13,768 - db_helper - INFO - Fetching expenses summary for date range: 2024-08-02 to 2024-08-03
+2026-05-31 11:50:25,021 - db_helper - INFO - Fetching expenses summary for date range: 2024-08-02 to 2024-08-03
+2026-05-31 11:52:00,081 - db_helper - INFO - Fetching expenses summary for date range: 2024-08-01 to 2024-08-31
+2026-05-31 11:52:50,518 - db_helper - INFO - Fetching expenses summary for date range: 2024-08-01 to 2024-08-31
+2026-05-31 11:53:41,766 - db_helper - INFO - Fetching expenses summary for date range: 2024-08-01 to 2024-08-31
+2026-05-31 11:54:47,548 - db_helper - INFO - Fetching expenses summary for date range: 2024-08-01 to 2024-08-31
+2026-05-31 11:55:12,239 - db_helper - INFO - Fetching expenses summary for date range: 2024-08-02 to 2024-08-03
+2026-05-31 11:55:32,849 - db_helper - INFO - Fetching expenses summary for date range: 2024-08-03 to 2024-08-25
+2026-05-31 12:46:40,658 - db_helper - INFO - Fetching expenses for date: 2024-08-01
+2026-05-31 12:46:41,340 - db_helper - INFO - Fetching expenses summary for date range: 2026-05-01 to 2026-05-31
+2026-05-31 12:47:10,901 - db_helper - INFO - Fetching expenses summary for date range: 2024-08-03 to 2026-05-31
+2026-05-31 12:47:46,145 - db_helper - INFO - Fetching expenses summary for date range: 2024-08-03 to 2024-10-03
+2026-05-31 12:47:51,871 - db_helper - INFO - Fetching expenses summary for date range: 2024-08-03 to 2024-10-01
+2026-05-31 12:48:00,253 - db_helper - INFO - Fetching expenses summary for date range: 2024-08-03 to 2024-09-12
+2026-05-31 12:56:29,191 - db_helper - INFO - Fetching expenses summary for date range: 2026-05-01 to 2026-05-31
+2026-05-31 12:57:28,491 - db_helper - INFO - Fetching expenses for date: 2024-08-01
+2026-05-31 12:57:28,613 - db_helper - INFO - Fetching expenses summary for date range: 2026-05-01 to 2026-05-31
