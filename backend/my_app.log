@@ -62,3 +62,8 @@
 2026-05-31 12:56:29,191 - db_helper - INFO - Fetching expenses summary for date range: 2026-05-01 to 2026-05-31
 2026-05-31 12:57:28,491 - db_helper - INFO - Fetching expenses for date: 2024-08-01
 2026-05-31 12:57:28,613 - db_helper - INFO - Fetching expenses summary for date range: 2026-05-01 to 2026-05-31
+2026-05-31 18:53:26,775 - db_helper - INFO - Fetching expenses for date: 2024-08-01
+2026-05-31 18:53:27,287 - db_helper - INFO - Fetching expenses summary for date range: 2026-05-01 to 2026-05-31
+2026-05-31 18:54:08,275 - db_helper - INFO - Fetching expenses for date: 2024-08-01
+2026-05-31 18:54:08,481 - db_helper - INFO - Fetching expenses summary for date range: 2026-05-01 to 2026-05-31
+2026-05-31 18:55:04,121 - db_helper - INFO - Fetching expenses summary for date range: 2024-08-02 to 2026-05-31
